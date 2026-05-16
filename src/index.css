@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Outfit", sans-serif;
+  --font-body: "Inter", sans-serif;
+
+  --color-bakery-cream: #FFFDF5;
+  --color-bakery-yellow: #FFD93D;
+  --color-bakery-orange: #FF8400;
+  --color-bakery-brown: #4F200D;
+  --color-bakery-red: #FF4D4D;
+}
+
+@layer base {
+  body {
+    @apply bg-bakery-cream text-bakery-brown font-body;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading tracking-tight;
+  }
+}
+
+.glass {
+  @apply bg-white/70 backdrop-blur-md border border-white/20;
+}
+
+.shadow-premium {
+  box-shadow: 0 10px 30px -10px rgba(79, 32, 13, 0.1);
+}
+
+.hover-lift {
+  @apply transition-transform duration-300 hover:-translate-y-2;
+}
